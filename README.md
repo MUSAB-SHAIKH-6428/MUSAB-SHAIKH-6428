@@ -35,6 +35,8 @@ Built a Dockerized ETL pipeline using Python and PostgreSQL with logging, stagin
 ### AWS Services
 - AWS EC2 (Elastic Compute Cloud): Scalable compute capacity/virtual servers in the cloud.
 
+- AWS EBS
+
 - AWS IAM (Identity and Access Management): Access management, user permissions, roles, and security keys.
 
 - AWS S3 (Simple Storage Service): Object and blob storage for data lakes.
