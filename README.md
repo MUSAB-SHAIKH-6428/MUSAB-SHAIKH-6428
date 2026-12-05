@@ -17,6 +17,16 @@ Aspiring Data Engineer pursuing B.E. Computer Engineering at Thadomal Shahani En
 - Rag Pipelines
 - LangChain & LangGraph 
 
+### AWS Services
+- AWS EC2
+- AWS EBS
+- AWS IAM 
+- AWS S3 
+- AWS Lambda
+- AWS Glue & AWS Crawlers
+- AWS Athena
+- AWS SDK
+
 ## Featured Project
 ### Production Grade ETL Pipeline
 Built a Dockerized ETL pipeline using Python and PostgreSQL with logging, staging tables, and automated data loading.
@@ -31,23 +41,6 @@ Built a Dockerized ETL pipeline using Python and PostgreSQL with logging, stagin
 - Titanic EDA
 
 ## Currently Learning
-
-### AWS Services
-- AWS EC2 (Elastic Compute Cloud): Scalable compute capacity/virtual servers in the cloud.
-
-- AWS EBS
-
-- AWS IAM (Identity and Access Management): Access management, user permissions, roles, and security keys.
-
-- AWS S3 (Simple Storage Service): Object and blob storage for data lakes.
-
-- AWS Lambda: Serverless compute functions triggered by events.
-
-- AWS Glue & AWS Crawlers: Serverless data integration/ETL service and metadata crawlers for data pipelines.
-
-- AWS Athena: Serverless interactive query service using standard SQL on S3 data.
-
-- AWS SDK: Software Development Kit used to interact with AWS services (specifically S3) programmatically.
 
 ### Apache Airflow
 
