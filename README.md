@@ -17,7 +17,7 @@ Aspiring Data Engineer pursuing B.E. Computer Engineering at Thadomal Shahani En
 - Rag Pipelines
 - LangChain & LangGraph 
 
-### AWS Services
+### AWS Services (Basic - Learning Phase)
 - AWS EC2
 - AWS EBS
 - AWS IAM 
